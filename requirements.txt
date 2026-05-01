@@ -1,0 +1,9 @@
+pip install streamlit pandas numpy scikit-learn
+Streamlit → UI create cheyyadaniki
+scikit-learn → ML model
+
+
+streamlit
+pandas
+numpy
+scikit-learn
